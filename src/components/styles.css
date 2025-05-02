@@ -1,0 +1,69 @@
+.navbar .navbar_logo {
+    max-width: 200px;
+    height: auto;
+  }
+
+body {
+    margin: 0;
+}
+
+.navbar {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 0rem 2rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0rem 1rem 0rem 1rem;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: text-shadow 0.3s;
+    position: relative;
+}
+
+.navbar a:hover {
+    /* color: #00d8ff */
+    text-shadow: 1px 1px 3px gainsboro;
+}
+
+.navbar .nav_link {
+    position: relative;
+}
+
+/* .navbar .nav-link.active{
+    background-color: red;
+} */
+
+.navbar .nav_link.active::after {
+    content: '';
+    position: absolute;
+    left: 15%;
+    bottom: -4px;
+    transform: translateX(-50%);
+    width: 30%;
+    height: 2px;
+    background-color: #00d8ff;
+    border-radius: 1px;
+}
+
+/* .navbar li:hover {
+    background-color: grey;
+} */
+
+/* .navbar ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+
+} */
+
+
+
