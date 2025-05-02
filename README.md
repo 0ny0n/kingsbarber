@@ -4,4 +4,4 @@ Website for Kings Barbershop and Coffee.
 - Home
 - Services
 - Location
-- Abnout Us
+- About Us
