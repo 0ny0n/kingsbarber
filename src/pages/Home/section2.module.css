@@ -1,0 +1,43 @@
+.family_container {
+  background-color: white;
+  border: 3px solid greenyellow;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.family_image {
+  margin-left: 3rem;
+  margin-right: 10rem;
+  flex: 1;
+  max-width: 900px;
+  width: 100%;
+  zoom: 110%;
+  height: 700px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.family_text {
+  background-color: white;
+  /* border: 1px solid white; */
+  padding: 3rem 2rem;
+  max-width: 1000px;
+}
+
+.family_text h1 {
+  background-color: white;
+  color: black;
+  font-size: 4.5rem;
+}
+
+.family_text p {
+  background-color: white;
+  color: black;
+  font-size: 1.8rem;
+  font-weight: 100;
+  line-height: 1.4;
+  margin-bottom: 2rem;
+}
