@@ -1,8 +1,8 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./global.css";
-import NavBar from "./Components/navbar";
+import NavBar from "./components/navbar";
 import Home from "./pages/Home";
-import Services from "./pages/Services";
+import Services from "./pages/Services/Services";
 import Location from "./pages/Location";
 import AboutUs from "./pages/AboutUs";
 
