@@ -21,7 +21,13 @@ import {
 
 function Card({ img, title, price, desc }) {
   return (
-    <div className={Styles.repeater_container}>
+    <motion.div
+      className={Styles.repeater_container}
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: false }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+    >
       <img className={Styles.repeater_img} src={img} alt={title} />
       <div className={Styles.repeater_text}>
         <h2>{title}</h2>
@@ -31,7 +37,7 @@ function Card({ img, title, price, desc }) {
         <div className={Styles.repeater_line}></div>
         <p>{desc}</p>
       </div>
-    </div>
+    </motion.div>
   );
 }
 

@@ -2,6 +2,11 @@
   --defWidth: 1500px;
 }
 
+/* Add this for native smooth scrolling behavior */
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
   padding: 0;
