@@ -4,7 +4,8 @@
 }
 
 .line {
-  width: 30%;
+  width: 100%;
+  max-width: 30%;
 }
 
 .pole_img {
@@ -14,15 +15,17 @@
 h1 {
   display: flex;
   padding: 2rem;
+  margin-bottom: 2rem;
   align-items: center;
   justify-content: center;
 }
 
 .head_tail {
   display: flex;
+  padding: 5rem 3rem;
   align-items: center;
   justify-content: center;
-  gap: 20rem;
+  gap: 5rem;
 }
 
 .repeater_container {
@@ -40,7 +43,9 @@ h1 {
 }
 
 .repeater_container hr {
-  width: 30%;
+  width: auto;
+  max-width: 30%;
+  margin: 0 auto;
 }
 
 .repeater_text {
@@ -74,6 +79,6 @@ h1 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: repeat(5, 1fr);
-  grid-column-gap: 30px;
+  grid-column-gap: 0px;
   grid-row-gap: 30px;
 }

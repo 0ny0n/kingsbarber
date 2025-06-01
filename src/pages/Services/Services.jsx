@@ -2,6 +2,22 @@ import Styles from "../Services/Services.module.css";
 import BarberPole from "../../assets/barberpole.png";
 import ProHaircut from "../../assets/procut.jpg";
 import HeadShave from "../../assets/headshave.jpg";
+import FadeCut from "../../assets/fade.jpg";
+import Placeholder from "../../assets/gakadagambar.png";
+import Shaving from "../../assets/shavinit.jpg";
+import BeardTrim from "../../assets/beardtrim.jpg";
+import BeardStyles from "../../assets/beardstyles.jpg";
+import KingsCut from "../../assets/kingscut.jpg";
+import KidsCut from "../../assets/kidscut.jpg";
+import HairTattoo from "../../assets/hairtattoo.jpg";
+
+import {
+  motion,
+  useInView,
+  useMotionValueEvent,
+  useScroll,
+  useTransform,
+} from "framer-motion";
 
 function Card({ img, title, price, desc }) {
   return (
@@ -41,59 +57,65 @@ function Services() {
           />
 
           <Card
-            img={HeadShave}
-            title="Head Shave"
+            img={FadeCut}
+            title="Classic Cut"
             price="200K"
-            desc="Lorem Ipsum Dolor "
+            desc="Traditional haircut or fade styles crafted to perfection."
+          />
+          <Card
+            img={Placeholder}
+            title="Simple Cut"
+            price="125K"
+            desc="A straightforward buzz cut for a clean, no-fuss style."
           />
           <Card
             img={HeadShave}
             title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
+            price="225K"
+            desc="Complete head shave for a bold, clean appearance."
           />
           <Card
-            img={HeadShave}
-            title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
+            img={Shaving}
+            title="Shaving"
+            price="185K"
+            desc="Hot and cold towel treatment followed by a clean shave and aftershave application."
           />
           <Card
-            img={HeadShave}
-            title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
+            img={BeardTrim}
+            title="Beard Trim"
+            price="100K"
+            desc="Neat beard trimming with premium beard oil products."
           />
           <Card
-            img={HeadShave}
-            title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
+            img={BeardStyles}
+            title="Beard Styles"
+            price="125K"
+            desc="Custom beard styling to match your personality and face shape."
           />
           <Card
-            img={HeadShave}
-            title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
+            img={KingsCut}
+            title="Kings Cut"
+            price="350K"
+            desc="Full grooming — haircut, wash, styling, shave, and hot & cold towel with aftershave."
           />
           <Card
-            img={HeadShave}
-            title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
+            img={KidsCut}
+            title="Kids Cut"
+            price="150K"
+            desc="Specially styled cuts for kids, including wash, styling, and product use."
           />
           <Card
-            img={HeadShave}
-            title="Head Shave"
+            img={HairTattoo}
+            title="Hair Tattoo"
             price="200K"
-            desc="Lorem Ipsum Dolor "
+            desc="Creative hair designs starting at affordable prices."
           />
-          <Card
-            img={HeadShave}
-            title="Head Shave"
-            price="200K"
-            desc="Lorem Ipsum Dolor "
-          />
+        </div>
+
+        <div className={Styles.head_tail}>
+          <hr className={Styles.line} />
+          <img className={Styles.pole_img} src={BarberPole} alt="Barber Pole" />
+          <hr className={Styles.line} />
         </div>
       </div>
     </div>

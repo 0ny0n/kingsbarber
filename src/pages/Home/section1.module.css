@@ -11,7 +11,7 @@
 
 .hero_text {
   /* border: 2px solid blue; */
-  padding: 0rem 5rem;
+  padding: 0 5rem;
   flex: 1;
   max-width: 100%;
 }
@@ -19,14 +19,12 @@
 .hero_text h2 {
   /* border: 2px solid grey; */
   font-size: 3rem;
-  min-height: 4rem;
   font-weight: 100;
 }
 
 .hero_text h1 {
   /* border: 2px solid grey; */
   font-size: 6rem;
-  /* min-height: 8rem; */
   margin-bottom: 2rem;
 }
 
