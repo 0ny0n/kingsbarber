@@ -19,9 +19,9 @@ function NavBar() {
         <NavLink to="/Location" className="nav_link" activeClassName="active">
           Location
         </NavLink>
-        <NavLink to="/About" className="nav_link" activeClassName="active">
+        {/* <NavLink to="/About" className="nav_link" activeClassName="active">
           About Us
-        </NavLink>
+        </NavLink> */}
       </div>
       <NavLink className="nav_button" to="https://">
         Book Now!

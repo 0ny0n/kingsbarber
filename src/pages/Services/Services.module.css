@@ -12,12 +12,19 @@
   width: 5%;
 }
 
-h1 {
+.title {
   display: flex;
-  padding: 2rem;
-  margin-bottom: 2rem;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+p {
+  font-size: 1.2rem;
+  color: #bababa;
+  margin: 1rem;
 }
 
 .head_tail {
@@ -33,12 +40,14 @@ h1 {
   max-width: 500px;
   margin: 0 auto;
   margin-bottom: 2rem;
+  border-radius: 20px;
   background-color: #2a2a2a;
   flex-direction: column;
 }
 
 .repeater_img {
   max-width: 500px;
+  border-radius: 20px 20px 0 0;
   height: auto;
 }
 
@@ -73,6 +82,7 @@ h1 {
 .repeater_bottom_text p {
   max-width: 350px;
   font-weight: 100;
+  color: #797979;
 }
 
 .grid_parent {

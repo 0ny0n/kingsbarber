@@ -1,0 +1,361 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles */
+.locationPage {
+  background-color: black;
+  color: #faf9f6;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  background: black;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: white;
+  /* Remove gradient text effect */
+  -webkit-text-fill-color: initial;
+  background-clip: initial;
+  -webkit-background-clip: initial;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #cfc7bd; /* Light taupe from palette */
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Main Content */
+.main {
+  padding: 4rem 0;
+}
+
+/* Image Section */
+.imageSection {
+  margin-bottom: 4rem;
+}
+
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.imageCard {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.imageCard:hover {
+  transform: translateY(-5px);
+}
+
+.imageCard img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.imageOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  padding: 2rem;
+  color: white;
+}
+
+.imageOverlay h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.imageOverlay p {
+  color: #cccccc;
+}
+
+/* Update info section */
+.infoSection {
+  background-color: #2a2a2a;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 4rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #333;
+}
+
+/* Update tab styles */
+.tab {
+  background: none;
+  border: none;
+  color: #cfc7bd;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.tab:hover {
+  color: #faf9f6;
+}
+
+.activeTab {
+  color: #cba135 !important; /* Gold color from palette */
+  border-bottom-color: #cba135;
+}
+
+.tabContent {
+  min-height: 300px;
+}
+
+/* Directions Tab */
+.directionsTab {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+/* Update map container */
+.mapContainer {
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 300px;
+}
+
+/* Add Google Maps iframe style */
+.googleMap {
+  width: 100%;
+  height: 100%;
+}
+
+/* Update address info */
+.addressInfo h3 {
+  color: white; /* Gold color from palette */
+  margin-bottom: 1rem;
+}
+
+.addressInfo p {
+  margin-bottom: 0.5rem;
+  color: #cfc7bd; /* Light taupe from palette */
+}
+
+.directionsBtn {
+  background-color: #cba135; /* Gold color from palette */
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.directionsBtn:hover {
+  background-color: #b08b2d; /* Slightly darker gold */
+}
+
+/* Update hours tab */
+.hoursTab h3 {
+  color: #cba135; /* Gold color from palette */
+  margin-bottom: 2rem;
+}
+
+.hoursList {
+  margin-bottom: 2rem;
+}
+
+.hourItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid #333;
+}
+
+.hourItem:last-child {
+  border-bottom: none;
+}
+
+.statusBadge {
+  text-align: center;
+}
+
+.openStatus {
+  background-color: #28a745;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* Update contact tab */
+.contactTab h3 {
+  color: #cba135; /* Gold color from palette */
+  margin-bottom: 2rem;
+}
+
+.contactMethods {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #2a2a2a;
+  border-radius: 10px;
+}
+
+.contactIcon {
+  font-size: 2rem;
+  width: 60px;
+  text-align: center;
+}
+
+.contactItem h4 {
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.contactItem p {
+  color: #cccccc;
+}
+
+/* Update CTA section */
+.ctaSection {
+  text-align: center;
+}
+
+.ctaCard {
+  background: #2a2a2a; /* Gold gradient */
+  padding: 3rem;
+  border-radius: 20px;
+}
+
+.ctaCard h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.ctaCard p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  background-color: #faf9f6; /* Off-white from palette */
+  color: #353535;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+}
+
+.secondaryBtn {
+  background-color: transparent;
+  color: white;
+  border: 2px solid #353535;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.secondaryBtn:hover {
+  background-color: green;
+  color: black;
+}
+
+.whatsappIcon {
+  font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .imageGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .directionsTab {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ctaCard h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .infoSection {
+    padding: 1rem;
+  }
+
+  .ctaCard {
+    padding: 2rem 1rem;
+  }
+}

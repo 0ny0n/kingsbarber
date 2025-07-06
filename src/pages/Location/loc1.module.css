@@ -1,0 +1,28 @@
+.loc1_container {
+  max-width: var(--defWidth);
+  margin: 0 auto;
+}
+
+.line {
+  width: 100%;
+  max-width: 30%;
+}
+
+.pole_img {
+  width: 5%;
+}
+
+.head_tail {
+  display: flex;
+  padding: 5rem 3rem;
+  align-items: center;
+  justify-content: center;
+  gap: 5rem;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}

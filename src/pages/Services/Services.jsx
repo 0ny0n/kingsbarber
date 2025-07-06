@@ -51,7 +51,10 @@ function Services() {
           <hr className={Styles.line} />
         </div>
 
-        <h1>Our Services</h1>
+        <div className={Styles.title}>
+          <h1>Our Services</h1>
+          <p>Testing testing testing testing testing</p>
+        </div>
 
         <div className={Styles.grid_parent}>
           <Card

@@ -14,7 +14,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/Services" element={<Services />} />
         <Route path="/Location" element={<Location />} />
-        <Route path="/About" element={<AboutUs />} />
+        {/* <Route path="/About" element={<AboutUs />} /> */}
       </Routes>
     </Router>
   );
