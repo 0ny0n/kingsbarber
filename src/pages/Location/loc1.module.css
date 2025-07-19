@@ -22,7 +22,15 @@
 
 .title {
   display: flex;
+  padding: 2rem;
+  margin-bottom: 2rem;
   align-items: center;
   justify-content: center;
   flex-direction: column;
+}
+
+.title p {
+  font-size: 1.2rem;
+  color: #bababa;
+  margin: 1rem;
 }
