@@ -1,39 +1,39 @@
 .navbar .navbar_logo {
-    max-width: 150px;
-    height: auto;
-  }
+  max-width: 150px;
+  height: auto;
+}
 
 body {
-    margin: 0;
+  margin: 0;
 }
 
 .navbar {
-    background-color: black;
-    color: white;
-    display: flex;
-    justify-content:space-between;
-    align-items: center;
-    gap: 2rem;
-    padding: 1rem 2rem;
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
 }
 
 .navbar a {
-    color: white;
-    text-decoration: none;
-    margin: 0rem 1rem 0rem 1rem;
-    font-weight: bold;
-    font-size: 1rem;
-    transition: text-shadow 0.3s;
-    position: relative;
+  color: white;
+  text-decoration: none;
+  margin: 0rem 1rem 0rem 1rem;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: text-shadow 0.3s;
+  position: relative;
 }
 
 .navbar a:hover {
-    /* color: #00d8ff */
-    text-shadow: 1px 1px 3px gainsboro;
+  /* color: #00d8ff */
+  text-shadow: 1px 1px 3px gainsboro;
 }
 
 .navbar .nav_link {
-    position: relative;
+  position: relative;
 }
 
 /* .navbar .nav-link.active{
@@ -41,31 +41,29 @@ body {
 } */
 
 .navbar .nav_link.active::after {
-    content: '';
-    position: absolute;
-    left: 15%;
-    bottom: -4px;
-    transform: translateX(-50%);
-    width: 30%;
-    height: 2px;
-    background-color: #00d8ff;
-    border-radius: 1px;
+  content: "";
+  position: absolute;
+  left: 15%;
+  bottom: -4px;
+  transform: translateX(-50%);
+  width: 30%;
+  height: 2px;
+  background-color: #00d8ff;
+  border-radius: 1px;
 }
 
 .navbar .nav_links {
-    display: flex;
-    gap: 3rem;
+  display: flex;
+  gap: 3rem;
 }
 
 .navbar .nav_button {
-    background-color: hsl(0, 0%, 20%);
-    padding: 1rem;
-    border-radius: 10px;
-    transition: background-color 0.3s;
+  background-color: hsl(0, 0%, 20%);
+  padding: 1rem;
+  border-radius: 10px;
+  transition: background-color 0.3s;
 }
 
 .nav_button:hover {
-    background-color: hsl(0, 0%, 10%);
+  background-color: hsl(0, 0%, 10%);
 }
-
-
