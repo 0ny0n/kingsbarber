@@ -21,24 +21,26 @@ const Loc3 = () => {
 
   return (
     <div className={Styles.info_container}>
-      <div className={Styles.info_button}>
-        <button
-          className={`${Styles.tab_button} ${
-            activeTab === "location" ? Styles.active : ""
-          }`}
-          onClick={() => setActiveTab("location")}
-        >
-          Location
-        </button>
+      <div className={Styles.button_container}>
+        <div className={Styles.info_button}>
+          <button
+            className={`${Styles.tab_button} ${
+              activeTab === "location" ? Styles.active : ""
+            }`}
+            onClick={() => setActiveTab("location")}
+          >
+            Location
+          </button>
 
-        <button
-          className={`${Styles.tab_button} ${
-            activeTab === "contact" ? Styles.active : ""
-          }`}
-          onClick={() => setActiveTab("contact")}
-        >
-          Contact
-        </button>
+          <button
+            className={`${Styles.tab_button} ${
+              activeTab === "contact" ? Styles.active : ""
+            }`}
+            onClick={() => setActiveTab("contact")}
+          >
+            Contact
+          </button>
+        </div>
       </div>
 
       {/* Animated wrapper */}

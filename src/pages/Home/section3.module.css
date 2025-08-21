@@ -43,3 +43,28 @@
   object-fit: cover;
   margin-bottom: 1rem;
 }
+
+@media (max-width: 768px) {
+  .section3_container {
+    margin: 3rem 1rem;
+  }
+
+  .info_container {
+    flex-direction: column;
+    padding: 1.5rem;
+    border-radius: 30px;
+  }
+
+  .info_container h2 {
+    margin-bottom: 1rem;
+  }
+
+  .info_general {
+    height: auto;
+    margin-bottom: 1.5rem;
+  }
+
+  .info_img {
+    max-width: 20%;
+  }
+}

@@ -71,12 +71,37 @@
   grid-row-gap: 0px;
 }
 
-@media screen and (max-width: 600px) {
+@media (max-width: 768px) {
   .grid_parent {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 1fr;
     grid-template-rows: repeat(4, 1fr);
-    grid-column-gap: 0px;
-    grid-row-gap: 0px;
+  }
+
+  .section4_container h1 {
+    font-size: 3rem;
+  }
+
+  .section4_container p {
+    font-size: 1rem;
+  }
+
+  .whyUs_container {
+    padding: 0rem;
+    padding-top: 1rem;
+  }
+
+  .whyUs_container p {
+    display: none;
+  }
+
+  .repeater_container {
+    padding: 1rem;
+  }
+  .repeater_container h2 {
+    font-size: 1.5rem;
+  }
+
+  .repeater_container p {
+    text-align: center;
   }
 }

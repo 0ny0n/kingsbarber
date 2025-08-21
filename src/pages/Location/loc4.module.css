@@ -51,3 +51,14 @@
   justify-content: center;
   gap: 5rem;
 }
+
+@media (max-width: 768px) {
+  .head_tail {
+    display: none;
+  }
+  .card {
+    margin: 0;
+    margin-top: 2rem;
+    border-radius: 0;
+  }
+}
