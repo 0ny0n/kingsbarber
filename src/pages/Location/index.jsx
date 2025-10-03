@@ -7,11 +7,6 @@ import Section4 from "./loc4";
 import Testing from "./testloc";
 
 function Location() {
-  const location = useLocation();
-
-  useEffect(() => {
-    window.scrollTo(0, 0); // Scroll to top on route change
-  }, [location.pathname]); // Trigger when pathname changes
 
   return (
     <>

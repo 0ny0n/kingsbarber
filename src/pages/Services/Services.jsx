@@ -53,7 +53,10 @@ function Services() {
 
         <div className={Styles.title}>
           <h1>Our Services</h1>
-          <p>Testing testing testing testing testing</p>
+          <p>
+            Discover our full range of premium grooming services, tailored for
+            every style and occasion.
+          </p>
         </div>
 
         <div className={Styles.grid_parent}>

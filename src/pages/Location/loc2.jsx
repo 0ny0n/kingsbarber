@@ -23,8 +23,8 @@ function loc2() {
           className={Styles.img}
         />
         <div className={Styles.text}>
-          <h3>Visit us at</h3>
-          <p>Jl. Padma No. 49, Legian</p>
+          <h3>Kings Barbershop</h3>
+          <p>Interior View</p>
         </div>
       </div>
     </div>
